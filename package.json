@@ -1,0 +1,27 @@
+{
+  "name": "studentmanagement",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/divyacoding12/studentmanagement#readme",
+  "bugs": {
+    "url": "https://github.com/divyacoding12/studentmanagement/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divyacoding12/studentmanagement.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "axios": "^1.7.4",
+    "nodemon": "^3.1.10",
+    "react-router-dom": "^6.26.1",
+    "redux": "^5.0.1",
+    "redux-thunk": "^3.1.0"
+  }
+}
